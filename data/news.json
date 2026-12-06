@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:09:05.990044Z",
+  "updated": "2026-12-06T16:11:10.917895Z",
   "total": 86,
   "sources": [
     "Adweek",
@@ -73,15 +73,15 @@
       "readingTime": 1
     },
     {
-      "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+      "title": "Google Explains Where Structured Data Fits In AI Mode via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
-      "fullContent": "<p>A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first.</p>\n<p>The post <a href=\"https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/\">Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.</p>",
-      "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
+      "fullContent": "<p>A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first.</p>\n<p>The post <a href=\"https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/\">Google Explains Where Structured Data Fits In AI Mode</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.</p>",
+      "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google Explains Where Structured Data Fits In AI Mode appeared first on Search Engine Journal .",
       "pubDate": "2026-12-04T17:08:08+00:00Z",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-structured-data-letterpress-card.jpg",
       "source": "Search Engine Journal",
-      "category": "digital",
-      "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
+      "category": "strategy",
+      "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google Explains Where Structured Data Fits In AI Mode appeared first on Search Engine Journal .",
       "readingTime": 1
     },
     {
