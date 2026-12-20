@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:58:45.504030Z",
+  "updated": "2026-12-20T13:05:11.406319Z",
   "total": 86,
   "sources": [
     "Adweek",
@@ -12,6 +12,30 @@
     "Sprout Social"
   ],
   "articles": [
+    {
+      "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+      "fullContent": "<p>Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages.</p>\n<p>The post <a href=\"https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/\">Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.</p>",
+      "description": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots appeared first on Search Engine Journal .",
+      "pubDate": "2026-12-20T13:04:43+00:00Z",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-web-crawler.jpg",
+      "source": "Search Engine Journal",
+      "category": "digital",
+      "summary": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots appeared first on Search Engine Journal .",
+      "readingTime": 1
+    },
+    {
+      "title": "2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
+      "fullContent": "<p>Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks.</p>\n<p>The post <a href=\"https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/\">2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.</p>",
+      "description": "Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks. The post 2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse appeared first on Search Engine Journal .",
+      "pubDate": "2026-12-19T13:00:00+00:00Z",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-two-core-updates-1600x840-1.jpg",
+      "source": "Search Engine Journal",
+      "category": "digital",
+      "summary": "Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks. The post 2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse appeared first on Search Engine Journal .",
+      "readingTime": 1
+    },
     {
       "title": "How to Find Old Tweets in 2027",
       "link": "https://neilpatel.com/blog/old-tweets/",
@@ -73,10 +97,10 @@
       "readingTime": 2
     },
     {
-      "title": "Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company via @sejournal, @MattGSouthern",
+      "title": "Martin Splitt Has Left Google After More Than Eight Years via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/",
       "fullContent": "<p>Martin Splitt, a member of Google’s Search Relations team who joined the company in April 2018, has left Google, according to a post on his personal site . He writes that “leadership and the Search organisation at Google have changed. Not in bad ways, but it means a different attitude at work, one that I’m not feeling at home in anymore.”</p>\n<p>His author page on Google’s Search Central Blog describes him as “Googlebot whisperer at the Google Search Relations team.”</p>\n<p>The post is dated Dec. 17 and says that was his last day, though Dec. 18 is technically his final day. In a Bluesky post on Dec. 18, he described “a wild 8+ years” at Google.</p>\n<p>Google’s JavaScript SEO video series was filmed in a temporary studio in Zurich in 2018, Splitt’s first year at the company, according to his post. In 2019, he was on stage at Google I/O with Zoe Clifford to introduce the evergreen Googlebot, and the first season of SEO Mythbusting was filmed that year too.</p>\n<p>The post also covers the launch of the Search Off the Record podcast and his work bringing Search Central Live to new countries, including Canada and South Africa.</p>\n<p>In a Search Off the Record episode that SEJ’s Roger Montti covered in October , Splitt explained that Google converts PDFs to HTML and indexes the converted version.</p>\n<p>Splitt was one of Google’s public voices on how Googlebot crawls and renders JavaScript sites, through the video series and the podcast. At Search Central Live events, he was one of the Googlers people could put those questions to in person.</p>\n<p>“The Google Search Relations team is relentlessly rooting and working for you, the community,” he writes in the post. “It hurts to see how many people think they’re not.”</p>\n<p>Splitt writes that he wants to “get back into a more engineering-focused role” and to continue with developer education and speaking. The post doesn’t say who at Google will take on his topics.</p>\n<p>In a Bluesky reply , he said his next step is still under the radar. The Search Central Blog had no post about his departure as of the morning of Dec. 18.</p>\n<p>Featured Image: Taljat David/Shutterstock</p>\n<p>Category News SEO Read Full Bio SEJ STAFF Matt G. Southern Senior News Writer at Search Engine Journal Matt G. Southern is the Senior News Writer at Search Engine Journal, where he has covered Google, SEO, and AI for over 13 years.</p>",
-      "description": "Martin Splitt has left Google, saying its leadership and Search organization changed 'not in bad ways' but he no longer feels at home. The post Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company appeared first on Search Engine Journal .",
+      "description": "Martin Splitt has left Google, saying its leadership and Search organization changed 'not in bad ways' but he no longer feels at home. The post Martin Splitt Has Left Google After More Than Eight Years appeared first on Search Engine Journal .",
       "pubDate": "2026-12-18T14:01:14+00:00Z",
       "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-zurich-2788383463.jpg",
       "source": "Search Engine Journal",
@@ -310,30 +334,6 @@
       "source": "Search Engine Journal",
       "category": "digital",
       "summary": "The new Google Ads Search Insights report connects search terms, ad copy, and landing pages, showing where Google AI changed what advertisers served. The post Google Ads Rolls Out New Search Insights Report appeared first on Search Engine Journal .",
-      "readingTime": 1
-    },
-    {
-      "title": "Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
-      "fullContent": "<p>Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness.</p>\n<p>The post <a href=\"https://www.searchenginejournal.com/google-january-2027-core-update/601905/\">Google Announces January Core Update With December’s Still Rolling Out</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.</p>",
-      "description": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness. The post Google Announces January Core Update With December’s Still Rolling Out appeared first on Search Engine Journal .",
-      "pubDate": "2026-12-16T23:20:13+00:00Z",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-january-2027-core-update.jpg",
-      "source": "Search Engine Journal",
-      "category": "digital",
-      "summary": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness. The post Google Announces January Core Update With December’s Still Rolling Out appeared first on Search Engine Journal .",
-      "readingTime": 1
-    },
-    {
-      "title": "Alchemer Launches Iris, an AI-Native Customer Feedback Platform",
-      "link": "https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/",
-      "fullContent": "<p>Alchemer's AI-native platform helps marketing, CX and research teams act on surveys, reviews and listings data. General availability begins in Q1 2027.</p>\n<p>The post <a href=\"https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/\">Alchemer Launches Iris, an AI-Native Customer Feedback Platform</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.</p>",
-      "description": "Alchemer's AI-native platform helps marketing, CX and research teams act on surveys, reviews and listings data. General availability begins in Q1 2027. The post Alchemer Launches Iris, an AI-Native Customer Feedback Platform appeared first on Search Engine Journal .",
-      "pubDate": "2026-12-16T20:31:40+00:00Z",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/alchemer-iris-ai-native-customer-feedback-platform-sej.png",
-      "source": "Search Engine Journal",
-      "category": "strategy",
-      "summary": "Alchemer's AI-native platform helps marketing, CX and research teams act on surveys, reviews and listings data. The post Alchemer Launches Iris, an AI-Native Customer Feedback Platform appeared first on Search Engine Journal .",
       "readingTime": 1
     },
     {
