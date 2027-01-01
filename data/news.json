@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:06:46.352371Z",
+  "updated": "2027-01-01T15:39:07.571414Z",
   "total": 86,
   "sources": [
     "Adweek",
@@ -12,6 +12,18 @@
     "Sprout Social"
   ],
   "articles": [
+    {
+      "title": "5 SEO Highlights & 5 Lowlights To Remember From 2026 via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
+      "fullContent": "<p>In 2026, Google launched multiple ways to report impressions and clicks from AI-generated results. I’ve spent much of the year comparing those numbers as they arrived with the traffic to my articles.</p>\n<p>There are several positives to report. There are also a few things I’m glad to leave behind in 2026.</p>\n<p>Some U.K. sites gained the ability to opt out of Google’s AI search features in a June test , and that option reached global availability by the end of August. Clicks from these features were reported in Search Console, but lumped in with a site’s other search clicks.</p>\n<p>From Dec. 1, clicks and CTR are reported for AI Overview and AI Mode results together , apart from other search clicks.</p>\n<p>Across 26 brands using Bing’s equivalent AI report, Jason Dodge reported on SEJ which kinds of URLs got cited the most. For one ecommerce brand, 10.4% of citations were PDFs, all instruction manuals.</p>\n<p>So there should be at least one person from product support able to contribute to discussions on AI citations.</p>\n<p>In March, Roger Montti pointed out that recipe searches in AI Mode required you to scroll down and click an image to surface links to the recipe site.</p>\n<p>By the end of June, some recipe searches returned a set of links at the top of the result with author, ratings, and number of ingredients.</p>\n<p>If you’ve made three good dinners from the same site, the author’s name is all you need to pick the fourth.</p>\n<p>In May, Google started labeling links from a reader’s Preferred Sources in AI Overviews and AI Mode. On Dec. 1, it announced Favorites , which combines those choices with Discover follows, and said a reader’s pick would apply across Top Stories, AI features in Search and Discover.</p>\n<p>Now comes the hard part: giving readers a reason to choose you.</p>\n<p>For the same six-week period in the fall of 2024 and 2026, Usermaven identified 363 websites with fewer organic search visits in 2026. Of these, 45% saw higher overall traffic levels than two years prior.</p>\n<p>That was the most encouraging number I reported all year.</p>\n<p>When Google added clicks to Search Console’s AI report, I took a look at my Gemini 4 Hydrogen story . From Nov. 12 through 29, its click-through rate from AI Overviews and AI Mode was 0.07%.</p>\n<p>My November core update story got 3.3% over the same days. I’ve stopped looking up the first one.</p>\n<p>On Oct. 4, Nozzle’s U.S. desktop results for “white label local seo” were nine sites, mostly companies selling exactly that. By Oct. 7, all nine were gone, and one of the replacements was a steakhouse in Jackson Hole, Wyoming.</p>\n<p>On Nov. 24, Google announced its next core update would take place in December . However, it wasn’t until Dec. 16, the date Google also announced an update for January , that it said the December update had begun on Dec. 2.</p>\n<p>One update announcement would have been plenty.</p>\n<p>A Local News Site Lost Ground Far From Home</p>\n<p>One aim of the February core update to Discover was to show users more results from sites located in their country. The number of articles from Syracuse.com appearing in the Discover feeds monitored by DiscoverSnoop fell 36% from the week before the update to the week following its completion.</p>\n<p>Syracuse.com’s losses in DiscoverSnoop’s audience score were much smaller in New York, where the site is located, than in Florida and California. This is the result I find most interesting.</p>\n<p>In February, after layoffs at The Washington Post, executive editor Matt Murray told staff that organic search traffic had fallen by nearly half in three years.</p>\n<p>In December, Business Insider announced plans to cut about a quarter of its staff. CEO Christian Baesler cited less reliable traffic from search and social platforms and AI answering more questions directly.</p>\n<p>This is the lowlight I’d most like to leave in 2026.</p>\n<p>If I could add one column to Search Console’s AI report next year, it would show how many of the people who clicked came back to read another story.</p>\n<p>20 SEO & AI Search Experts’ Advice For 2027: What To Stop Doing & What To Do Instead</p>\n<p>21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor</p>\n<p>Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence</p>\n<p>Category SEO Read Full Bio SEJ STAFF Matt G. Southern Senior News Writer at Search Engine Journal Matt G. Southern is the Senior News Writer at Search Engine Journal, where he has covered Google, SEO, and AI for over 13 years.</p>",
+      "description": "From AI citations for instruction manuals to a steakhouse in a rank tracker, here are our five SEO highlights and five lowlights of 2026. The post 5 SEO Highlights & 5 Lowlights To Remember From 2026 appeared first on Search Engine Journal .",
+      "pubDate": "2027-01-01T13:00:24+00:00Z",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-highlights-lowlights-2026.jpg",
+      "source": "Search Engine Journal",
+      "category": "digital",
+      "summary": "In 2026, Google launched multiple ways to report impressions and clicks from AI-generated results. I’ve spent much of the year comparing those numbers as they arrived with the traffic to my articles. There are also a few things I’m glad to leave behind in 2026. sites gained the ability to opt out of Google’s AI search features in a June test , and that option reached global availability by the end of August. Clicks from these features were reported in Search Console, but lumped in with a site’s other search clicks.",
+      "readingTime": 4
+    },
     {
       "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027 via @sejournal, @brookeosmundson",
       "link": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
@@ -406,18 +418,6 @@
       "source": "Adweek",
       "category": "digital",
       "summary": "SUBSCRIPTION ONLY By Jack Neff Subscriber benefit: share articles with anyone ADWEEK subscribers can share full articles, even with non-subscribers. But after four years, 2027 may be the year it’s really expected to deliver both on the investment and on the hype. So we asked experts on the buy and sell sides of the TV industry how they expect that to play out next year. The consensus was for plenty of impact from agentic tools on the buying process and improving efficiency, along with some new viewer-friendly capabilities. But there’s also a generous smattering of doubts about accuracy and transparency behind what the agents are doing.",
-      "readingTime": 1
-    },
-    {
-      "title": "Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/",
-      "fullContent": "<p>These are plugins worth installing in 2027 across nine categories, selected on features, reliability, and 2026 vulnerability records.</p>\n<p>The post <a href=\"https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/\">Essential WordPress Plugins Worth Installing In 2027</a> appeared first on <a href=\"https://www.searchenginejournal.com\">Search Engine Journal</a>.</p>",
-      "description": "These are plugins worth installing in 2027 across nine categories, selected on features, reliability, and 2026 vulnerability records. The post Essential WordPress Plugins Worth Installing In 2027 appeared first on Search Engine Journal .",
-      "pubDate": "2026-12-28T18:00:16+00:00Z",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-plugins-377.jpeg",
-      "source": "Search Engine Journal",
-      "category": "digital",
-      "summary": "These are plugins worth installing in 2027 across nine categories, selected on features, reliability, and 2026 vulnerability records. The post Essential WordPress Plugins Worth Installing In 2027 appeared first on Search Engine Journal .",
       "readingTime": 1
     },
     {
